@@ -1,0 +1,1 @@
+{"name":"bellwrack-deckbuilder","version":"1.0.0","description":"Bellwrack — climb a drowned bell tower room by room: build your deck, read enemy intents, spend 3 Energy a turn, silence the Warden.","license":"MIT","private":true,"type":"module","scripts":{"build":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","serve":"python3 -m http.server 8000 --directory game"}}
